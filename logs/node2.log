@@ -1,0 +1,15 @@
+2025-10-15 16:43:51,073 [INFO] DME node2 listening on 127.0.0.1:10002
+2025-10-15 16:51:59,680 [INFO] DME node2 listening on 127.0.0.1:10002
+2025-10-15 16:52:52,071 [INFO] [REQUEST] Node node2 requesting CS with ts=1; waiting replies from {'node1', 'node3'}
+2025-10-15 16:52:52,075 [INFO] [REPLY_RECV] got REPLY from node1. pending: {'node3'}
+2025-10-15 16:52:52,081 [INFO] [REPLY_RECV] got REPLY from node3. pending: set()
+2025-10-15 16:52:52,083 [INFO] [ENTER_CS] Node node2 entering critical section (ts=1)
+2025-10-15 16:52:52,086 [INFO] [RELEASE] Node node2 releasing CS (ts=1)
+2025-10-15 17:40:01,147 [INFO] [REPLY] sent REPLY to node3 (their ts=8)
+2025-10-15 17:40:01,183 [INFO] [RELEASE] processed RELEASE from node3
+2025-10-15 21:57:49,826 [INFO] [REQUEST] Node node2 requesting CS with ts=15; waiting replies from {'node1', 'node3'}
+2025-10-15 21:57:49,853 [INFO] [REPLY_RECV] got REPLY from node1. pending: {'node3'}
+2025-10-15 21:57:49,873 [INFO] [REPLY_RECV] got REPLY from node3. pending: set()
+2025-10-15 21:57:49,880 [INFO] [ENTER_CS] Node node2 entering critical section (ts=15)
+2025-10-15 21:57:49,901 [INFO] [RELEASE] Node node2 releasing CS (ts=15)
+2025-10-23 09:04:09,571 [INFO] DME node2 listening on 127.0.0.1:10002
